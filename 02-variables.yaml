@@ -1,25 +1,21 @@
 - name: practice variables
-  hosts: local
-  conections: local
+  hosts: localhost
+  connections: local
 
   vars:
    course: devops
+   trainer: siva
+   duration: 150hrs
 
   tasks:
     - name: print course name
       debug:
         msg: "I am learning {{ course }}"
 
-  vars:
-    trainer: siva
-
   tasks:
-   -name: print trainer name
+   - name: print trainer name
      debug:
        msg: "Trainer name is {{ trainer }}"
-
-  vars:
-   duration: 150hrs
 
   tasks:
    - name : print duration
