@@ -1,6 +1,6 @@
 - name: practice variables
   hosts: localhost
-  connections: local
+  connection: local
 
   vars:
    course: devops
