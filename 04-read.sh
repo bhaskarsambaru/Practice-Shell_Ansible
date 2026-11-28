@@ -1,5 +1,4 @@
 #!/bin/bash
 
-echo "enter your name: " name
-read -p name
+read -p "enter your name: " name
 echo "my name is $name"
