@@ -12,10 +12,10 @@
       debug:
         msg: "I am learning {{ course }}"
 
-   -  name: print trainer name
-      debug:
-        msg: "Trainer name is {{ trainer }}"
+    -  name: print trainer name
+       debug:
+         msg: "Trainer name is {{ trainer }}"
 
-   -  name : print duration
-      debug:
-        msg: "Total duration is {{ duration }}"
+    -  name : print duration
+       debug:
+         msg: "Total duration is {{ duration }}"
