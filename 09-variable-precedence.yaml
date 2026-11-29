@@ -6,7 +6,7 @@
   vars:
 
    - name: username
-     prompt: "Enter your name:"
+     prompt: "Enter your username: "
 
      tasks:
       - name: print username
