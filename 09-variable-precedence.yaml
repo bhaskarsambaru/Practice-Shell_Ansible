@@ -1,6 +1,6 @@
 - name: Practice variable precedence
-  hosts: localhosts
-  connection: localhosts
+  hosts: localhost
+  connection: local
   gather_facts: false
 
   vars:
