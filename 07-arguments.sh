@@ -1,0 +1,11 @@
+#!/bin/bash
+
+name=$1
+age=$2
+skill=$3
+trainer=$3
+
+echo "My name is $name"
+echo "My age is $age"
+echo "My skill is $skill"
+echo "My traine name is $trainer"
