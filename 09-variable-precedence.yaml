@@ -1,0 +1,14 @@
+- name: Practice variable precedence
+  host: localhost
+  connection: local
+  gather_facts: false
+
+  vars:
+
+   - name: username
+     prompt: "Enter your name:"
+
+     tasks:
+      - name: print username
+        debug:
+          msg: "My name is {{ username }}" 
