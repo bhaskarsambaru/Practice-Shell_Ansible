@@ -1,11 +1,9 @@
 #!/bin/bash
 
-read -p "Enter first number: "
-read -p "Enter secound number: "
+read -p "Enter first number: " a
+read -p "Enter secound number: " b
 
-Enter first number=a
-Enter secound number=b
 
 sum=$((a+b))
 
-echo "Addistion is $sum"
+echo "Addition is $sum"
