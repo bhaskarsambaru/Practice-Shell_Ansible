@@ -1,4 +1,4 @@
-- name : user input 
+- name: user input 
   hosts: localhost
   connection: local
   gather_facts: false
@@ -6,7 +6,7 @@
   vars_prompt:
    
    - name: username
-     prompt: Enter your name:
+     prompt: Enter your name :
      private: false
 
   tasks:
@@ -15,7 +15,7 @@
       msg: "My name is {{ name }}"
 
   - name : age
-    prompt: Enter your age:
+    prompt: Enter your age :
     private: false
 
   tasks:
@@ -24,7 +24,7 @@
        msg: "My age is {{ age }}"
 
    - name: skill
-     prompt: Enter you age:
+     prompt: Enter you age :
      private: false
 
   tasks:
