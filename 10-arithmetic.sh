@@ -6,4 +6,4 @@ read -p "Enter secound number: "
 Enter first number=a
 Enter secound number=b
 
-sum=$(($a+$b))
+sum=$((a+b))
