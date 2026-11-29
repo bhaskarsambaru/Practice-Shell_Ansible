@@ -4,11 +4,9 @@
   gather_facts: false
 
   vars:
+   username: bhaskar
 
-   - name: username
-     prompt: "Enter your username: "
-
-     tasks:
+  tasks:
       - name: print username
         debug:
           msg: "My name is {{ username }}" 
