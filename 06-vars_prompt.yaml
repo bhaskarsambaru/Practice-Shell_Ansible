@@ -37,6 +37,6 @@
      private: false
 
   tasks:
-   - name: print trainer name
+   - name: print trainer
      debug:
-       msg: "My trainer name is {{ trainer }}"                     
+       msg: "My trainer is {{ trainer }}"                     
