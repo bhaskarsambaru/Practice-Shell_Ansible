@@ -4,10 +4,10 @@
   gather_facts: false
 
   tasks:
-   -name: print name
-   debug:
-    msg: "My name is {{ name }}"
+   - name: print name
+     debug:
+       msg: "My name is {{ name }}"
   
-   -name: print age
-   debug:
-    msg: "My age is {{ age }}"
+   - name: print age
+     debug:
+       msg: "My age is {{ age }}"
