@@ -7,3 +7,5 @@ Enter first number=a
 Enter secound number=b
 
 sum=$((a+b))
+
+echo "Addistion is $sum"
