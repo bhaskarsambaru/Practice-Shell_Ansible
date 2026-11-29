@@ -1,0 +1,42 @@
+- name : user input 
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  vars_prompt:
+   
+   - name: username
+     prompt: Enter your name:
+     private: false
+
+  tasks:
+  - name : print user name
+    debug:
+      msg: "My name is {{ name }}"
+
+  - name : age
+    prompt: Enter your age:
+    private: false
+
+  tasks:
+   - name: print age
+     debug:
+       msg: "My age is {{ age }}"
+
+   - name: skill
+     prompt: Enter you age:
+     private: false
+
+  tasks:
+   - name: print skill
+     debug:
+       msg: "My skill is {{ skill }}"
+
+   - name : trainer
+     prompt: Enter Your trainer name:
+     private: false
+
+  tasks:
+   - name: print trainer name
+     debug:
+       msg: "My trainer name is {{ trainer }}"                     
