@@ -5,23 +5,25 @@
 
   vars:
    course: Devops
-   duration: 150hrs
-   cpu: 85.5%
+   duration: 150
+   cpu: 85.5
    status: true
    skills:
-      first: linux
-      third: ansible
-   username: bhaskar
-   experience : "3 years"
+     - linux
+     - ansible
+     - aws
+   employee:
+    username: bhaskar
+    experience : 3
 
-   tasks:
+  tasks:
     - name: print data types
       debug:
         msg: "My course is {{ course }}"
-        msg: "Course duration is {{ duration }}"
-        msg: "Cpu Utilization is {{ cpu }}"
-        msg: "Active status is {{ status }}"
-        msg: "My first skill is skill[0]"
-        msg: "My Third skill is skill[1]"
-        msg: "My name is {{ username }}"
-        msg: "my experience is {{ experience }}"
+          - "Course duration is {{ duration }} hours"
+          - "Cpu Utilization is {{ cpu }}"
+          - "Active status is {{ status }}"
+          - "My first skill is {skill[0]}"
+          - "My Third skill is {skill[2]}"
+          - "My name is {{ employee.username }}"
+          - "My experience is {{ employee.experience }}"
