@@ -1,6 +1,6 @@
 - name: Arthemetic operation in ansible
   hosts: local
-  connectiom: localhost
+  connection: localhost
   gather_facts: false
 
   vars_prompt:
