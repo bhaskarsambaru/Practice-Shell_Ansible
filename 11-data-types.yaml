@@ -1,0 +1,26 @@
+- name: Practice data types
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  vars:
+   course: Devops
+   duration: 150hrs
+   cpu: 85.5%
+   status: true
+   skills:
+      first: linux
+      third: ansible
+   username: bhaskar
+   experience : "3 years"
+
+  tasks:
+    debug:
+     msg: "My course is {{ course }}"
+     msg: "Course duration is {{ duration }}"
+     msg: "Cpu Utilization is {{ cpu }}"
+     msg:: "Active status is {{ status }}"
+     msg: "My first skill is skill[0]"
+     msg: "My Third skill is skill[1]"
+     msg: "My name is {{ username }}"
+     msg: "my experience is {{ experience }}"
