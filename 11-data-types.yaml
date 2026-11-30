@@ -14,12 +14,12 @@
    username: bhaskar
    experience : "3 years"
 
-  tasks:
+   tasks:
     debug:
      msg: "My course is {{ course }}"
      msg: "Course duration is {{ duration }}"
      msg: "Cpu Utilization is {{ cpu }}"
-     msg:: "Active status is {{ status }}"
+     msg: "Active status is {{ status }}"
      msg: "My first skill is skill[0]"
      msg: "My Third skill is skill[1]"
      msg: "My name is {{ username }}"
