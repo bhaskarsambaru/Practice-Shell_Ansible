@@ -19,7 +19,8 @@
   tasks:
     - name: print data types
       debug:
-        msg: "My course is {{ course }}"
+        msg: 
+          - "My course is {{ course }}"
           - "Course duration is {{ duration }} hours"
           - "Cpu Utilization is {{ cpu }}"
           - "Active status is {{ status }}"
