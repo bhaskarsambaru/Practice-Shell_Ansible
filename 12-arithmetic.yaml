@@ -4,7 +4,7 @@
   gather_facts: false
 
   vars_prompt:
-    a: Enter first number: " 
+    a: "Enter first number: " 
     b: "Enter secound number: " 
 
   tasks:
