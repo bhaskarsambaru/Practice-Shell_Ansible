@@ -4,9 +4,9 @@
   gather_facts: false
 
   vars_prompt:
-    -name: age
-    prompt: "Enter your age"
-    private: false
+    - name: age
+      prompt: "Enter your age"
+      private: false
 
   tasks:   
    - name: check eligible age
