@@ -4,8 +4,12 @@
   gather_facts: false
 
   vars_prompt:
-    a: "Enter first number: " 
-    b: "Enter secound number: " 
+   - name: a
+     prompt: "Enter first number"
+     private: false
+   - name: b
+     prompt: "Enter secound number"
+     private: false
 
   tasks:
    - name : print operation values
