@@ -10,8 +10,8 @@ elif [ "$cpu" -ge 70 ]; then
 
 echo "CPU utilization is Warning"
 
-else [ "$cpu" -le 70 ]; then
+else
 
-echo "CPU utilization is normal"
+echo "CPU utilization is Normal"
 
 fi
