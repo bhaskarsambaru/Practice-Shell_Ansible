@@ -12,11 +12,11 @@
      private: false
 
   tasks:
-   - name : prinit operation values
+   - name : print operation values
      debug:
        msg:
-        - "Addidtin is {{ (a | init)+(b | init) }}"
-        - "Subtraction is {{ (a | init)-(b | init) }}"
-        - "Multiplication is {{ (a | init)*(b | init) }}"
-        - "Division is {{ (a | init)/(b | init) }}"
-        - "Reminder is {{ (a | init)%(b | init) }}"
+        - "Addidtion is {{ (a | int)+(b | int) }}"
+        - "Subtraction is {{ (a | int)-(b | int) }}"
+        - "Multiplication is {{ (a | int)*(b | int) }}"
+        - "Division is {{ (a | int)/(b | int) }}"
+        - "Reminder is {{ (a | int)%(b | int) }}"
