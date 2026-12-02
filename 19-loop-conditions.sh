@@ -1,6 +1,6 @@
 #!/bin/bash
 
-for service i sshd nginix git mysql
+for service in sshd nginix git mysql
 do
   if systemctl status $service; $?; then
    echo "The $service is running"
