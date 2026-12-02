@@ -7,13 +7,12 @@
     age: 18
 
   tasks:   
-
-   - name: check age
+   - name: check eligible age
      ansible,builtin.debug:
       msg: "You are eligible for vote"
      when: age >= 18
 
-   - name: Check age
+   - name: Check no-eligible age
      ansible.builtin.debug: 
       msg: "You are eligible for vote"
      when: age < 18               
