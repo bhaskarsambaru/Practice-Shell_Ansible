@@ -14,9 +14,9 @@
       msg: "You are eligible for vote"
      when: ( age | int ) >= 18
 
-   - name: Check no-eligible age
+   - name: Check not eligible age
      ansible.builtin.debug: 
-      msg: "You are eligible for vote"
+      msg: "You are not eligible for vote"
      when: ( age | int ) < 18               
 
               
