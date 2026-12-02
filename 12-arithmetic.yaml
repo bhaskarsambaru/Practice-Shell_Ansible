@@ -15,7 +15,7 @@
    - name : print operation values
      debug:
        msg:
-        - "Addidtin is {{a+b}}"
+        - "Addidtin is {{ a+b }}"
         - "Subtraction is {{ a-b }}"
         - "Multiplication is {{ a*b }}"
         - "Division is {{ a/b }}"
