@@ -4,15 +4,18 @@
   gather_facts: false
 
   vars:
-    age= 18
+    age: 18
 
-- name: check age
-  ansible,builtin.debug:
-                    msg: "You are eligible for vote"
-                  when: age >= 18
-  - name: Check age
-    ansible.builtin.debug: 
-                      msg: "You are eligible for vote"
-                    when: age < 18               
+  tasks:   
+
+   - name: check age
+     ansible,builtin.debug:
+      msg: "You are eligible for vote"
+     when: age >= 18
+
+   - name: Check age
+     ansible.builtin.debug: 
+      msg: "You are eligible for vote"
+     when: age < 18               
 
               
