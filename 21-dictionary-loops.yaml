@@ -1,0 +1,25 @@
+- name: Practice loops using dictionaries
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  vars:
+   employees:
+    - name: Ramesh
+      skill: linux
+      experience: 3
+       
+    - name: suresh
+      skill: aws
+      experience: 4
+
+    - name: mahesh
+      skill: ansible
+      experience: 5
+
+  tasks:
+   - name: Print employees skills
+     ansible.builtin.debug:
+      msg: "{{ item }} {{ item.name }} has {{ item.experience }} years of experience in {{ item.skill }}"
+     loop: "{{ employees }}"
+
