@@ -10,7 +10,8 @@
     - mysql
     - top
 
+  tasks:
     - name: Print service names
       ansible.builtin.debug:
-       msg: "Checking {{ services }}"
-      loops: "{{ services }}" 
+       msg: "Checking {{ item }}"
+      loop: "{{ services }}"
