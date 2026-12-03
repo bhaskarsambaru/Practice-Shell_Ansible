@@ -12,5 +12,5 @@
 
     - name: Print service names
       ansible.builtin.debug:
-       msg: "Checking {{ item }}"
+       msg: "Checking {{ services }}"
       loops: "{{ services }}" 
