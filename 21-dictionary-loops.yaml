@@ -20,6 +20,6 @@
   tasks:
    - name: Print employees skills
      ansible.builtin.debug:
-      msg: "{{ item }} {{ item.name }} has {{ item.experience }} years of experience in {{ item.skill }}"
+      msg: "{{ item.name }} has {{ item.experience }} years of experience in {{ item.skill }}"
      loop: "{{ employees }}"
 
