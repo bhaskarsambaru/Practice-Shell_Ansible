@@ -1,0 +1,16 @@
+- name: Practice loops in ansible
+  hosts: local
+  connection: localhosts
+  gather_facts: false
+
+  vars:
+   services:
+    - nginx
+    - sshd
+    - mysql
+    - top
+
+    - name: Print service names
+      ansible.builtin.debug:
+       msg: "Checking {{ item }}"
+      loops: "{{ services }}" 
