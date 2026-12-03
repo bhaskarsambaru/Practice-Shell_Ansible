@@ -1,0 +1,18 @@
+- name: lopps with conditions
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  vars:
+   servers:
+    - name: server1
+      disk: 90
+    - name: server 2
+      disk: 60
+
+  tasks:
+   - name: Disk utili monitoring
+     ansible.builtin.debug:
+      msg: "Warning:{{ item.name}} disk utilization is {{ item.disk }}%" 
+     loop: "{{ servers }}"
+     when: "{{ item.disk }} >= 80"
