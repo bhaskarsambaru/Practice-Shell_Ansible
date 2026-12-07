@@ -21,15 +21,14 @@ if [ -f "$path" ]; then
  echo "$path is available"
  exit 0
 else
- echo "$path is not available"
+    echo "$path is not available"
 fi
-done
+
 if [ "$attempts" -lt "$max_attempts" ]; then
     sleep "$retry_intervals"
 fi
 
 attempts=$((attempts + 1))
-
 done
 
 
