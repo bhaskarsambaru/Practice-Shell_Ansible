@@ -2,7 +2,7 @@
 
 ### service health-check requirement ###
 
-read -p: "Enter Service name " service
+read -p: "Enter Service name "
 
 if $service [ check service status]; then
 
