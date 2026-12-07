@@ -25,9 +25,9 @@ else
 fi
 done
 if attempts=$((attempts + 1)); then
- sleep "$retry_intervals"
+    sleep "$retry_intervals"
 else
- echo "File is not available"
+    echo "File is not available"
 fi
 
 
