@@ -4,7 +4,7 @@
 
 read -p "Enter Service name: " service
 
-if '[ systemctl status $service ]'; then
+if systemctl is-active --quiet "$service"; then
 
 echo "$service is running"
 
