@@ -7,7 +7,7 @@ max_attempts=3
 retray=2
 attempts=3
 
-while '[ -z "$path"]'; do
+while '[ -f "$path"]'; do
 
 if ls -l $path is available; then
  echo "$path is vailable"
