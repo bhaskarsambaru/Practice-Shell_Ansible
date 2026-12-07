@@ -9,3 +9,7 @@ if [ -f $path ]; then
 else 
  echo "$path is not available"
 fi
+
+if [ -z $path ]; then
+
+ echo "[ERROR] file not exist."
