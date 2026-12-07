@@ -2,7 +2,7 @@
 
 ### service health-check requirement ###
 
-read -p "Enter Service name: "
+read -p "Enter Service name: " service
 
 if '[ systemctl status $service ]'; then
 
