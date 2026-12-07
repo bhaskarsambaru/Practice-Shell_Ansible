@@ -9,4 +9,3 @@ if [ -f $path ]; then
 else 
  echo "$path is not available"
 fi
-done
