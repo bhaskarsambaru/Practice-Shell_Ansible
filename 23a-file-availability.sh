@@ -24,10 +24,12 @@ else
  echo "$path is not available"
 fi
 done
-if attempts=$((attempts + 1)); then
+if [ "$attempts" -lt "$max_attempts" ]; then
     sleep "$retry_intervals"
-else
-    echo "File is not available"
 fi
+
+attempts=$((attempts + 1))
+
+done
 
 
