@@ -8,6 +8,7 @@ if [ -z "$path" ]; then
 
  echo "File path is not available."
  exit 1
+ 
 max_attempts=3
 retry_intervals=3
 attempts=1
@@ -19,6 +20,7 @@ if $path is available; then
 else
  echo "$path is not available"
 fi
+
 done
 
 
