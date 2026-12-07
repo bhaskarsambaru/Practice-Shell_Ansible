@@ -10,18 +10,24 @@ if [ -z "$path" ]; then
  exit 1
 fi
 max_attempts=3
-retry_intervals=3
+retry_intervals=4
 attempts=1
 
-while [ $attempts/$max_attempts ]; do
+while [ "$attempts" -le "$max_attempts" ]; do
 
-if $path is available; then
+echo "attempt $attempts/$max_attempts"
+
+if [ -f "$path" ]; then
  echo "$path is available"
+ exit 0
 else
  echo "$path is not available"
 fi
-
 done
-
+if attempts=$((attempts + 1)); then
+ sleep "$retry_intervals"
+else
+ echo "File is not available"
+fi
 
 
