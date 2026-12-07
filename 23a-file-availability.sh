@@ -19,7 +19,7 @@ if $path is available; then
 else
  echo "$path is not available"
 fi
-
+done
 
 
 
