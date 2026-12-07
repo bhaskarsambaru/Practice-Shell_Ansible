@@ -2,16 +2,24 @@
 
 ### File available -- Automation #####
 
-read -p "Enter File path: " path
+read -p "Enter file path: " path
 
 if [ -z "$path" ]; then
- echo "[ERROR] file not exist."
- fi
-exit 1
 
-if [ -f "$path" ]; then
- echo "$path is vailable"
-else 
+ echo "File path is not available."
+ exit 1
+max_attempts=3
+retry_intervals=3
+attempts=1
+
+while [ $attempts/$max_attempts ]; do
+
+if $path is available; then
+ echo "$path is available"
+else
  echo "$path is not available"
 fi
+
+
+
 
