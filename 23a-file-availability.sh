@@ -13,3 +13,4 @@ fi
 if [ -z $path ]; then
 
  echo "[ERROR] file not exist."
+ fi
