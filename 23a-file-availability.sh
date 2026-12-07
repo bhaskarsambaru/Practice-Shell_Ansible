@@ -9,7 +9,7 @@ attempts=3
 
 while '[ -z "$path"]'; do
 
-if File $path is available; then
+if ls -l $path is available; then
  echo "$path is vailable"
 else 
  echo "$path is not available"
