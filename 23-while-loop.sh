@@ -3,6 +3,9 @@
 ### service health-check requirement ###
 
 read -p "Enter Service name: " service
+max_attempts=5
+retry_intervals=5
+attempt=1
 
 if [ -z "$service" ]; then
  echo "[ERROR] Service name cannot be empty."
@@ -12,3 +15,7 @@ elif systemctl is-active --quiet "$service"; then
 else
  echo "$service is not running"
 fi
+while [ "$attempt" -le "$max_attemps" ]; do
+ sleep "$retry_intervals"
+ attempt=$((attempt + 1))
+done
