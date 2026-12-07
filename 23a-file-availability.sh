@@ -3,8 +3,11 @@
 ### File available -- Automation #####
 
 read -p "Enter File path: " path
+max_attempts=3
+retray=2
+attempts=3
 
-while '[ -f "$path"]'; do
+while '[ -z "$path"]'; do
 
 if File $path is available; then
  echo "$path is vailable"
