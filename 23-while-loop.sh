@@ -15,7 +15,7 @@ elif systemctl is-active --quiet "$service"; then
 else
  echo "$service is not running"
 fi
-while [ "$attempt" -le "$max_attemps" ]; do
+while [ "$attempt" -le "$max_attempts" ]; do
  sleep "$retry_intervals"
  attempt=$((attempt + 1))
 done
